@@ -1,0 +1,33 @@
+# Štefan Ružbašan – automatizácie, AI riešenia a weby (stefanr.eu)
+
+> Štefan Ružbašan je nezávislý špecialista z Brna (podnikateľ s českým IČO 23444649, nie je platiteľ DPH). Pre menšie firmy a živnostníkov zo Slovenska a Česka prepája firemné systémy (CRM, ERP, e-mail, tabuľky), automatizuje opakujúcu sa administratívu, nasadzuje praktické AI riešenia a tvorí weby na mieru, aj s online rezerváciami. Pracuje online, komunikuje po slovensky, česky aj anglicky. Úvodná 20-minútová konzultácia je bezplatná.
+
+## Služby a ceny
+- Web na mieru (do 5 podstránok, mobilná verzia, kontaktný formulár, pomoc s textami, príprava pre Google aj AI vyhľadávače ako ChatGPT, 14 dní úprav po spustení): od 200 € (cca 4 900 Kč). Online rezervácie za príplatok.
+- Automatizácia a integrácie systémov (n8n, Make, API, ETL; Pipedrive, ClickUp, Pohoda, Helios, Excel, Gmail/Outlook, Slack, Power BI): cena podľa rozsahu, 30 dní podpory v cene.
+- Praktické AI riešenia (AI extrakcia údajov z faktúr a dokumentov, triedenie dopytov, AI asistenti/chatboty nad firemnými podkladmi): cena podľa rozsahu, 30 dní ladenia v cene.
+- Pri automatizácii a AI zaznie orientačná suma na bezplatnom hovore, pevná cena príde do 2 dní.
+- Mesačná starostlivosť: správa webu 9 €, údržba automatizácií 15 €, AI asistent v prevádzke 19 € mesačne.
+- Ceny sú konečné (nie je platiteľ DPH). Polovica vopred, zvyšok po odovzdaní.
+
+## Ako spolupráca prebieha
+1. Bezplatný 20-minútový online hovor.
+2. Návrh riešenia a pevná cena vopred.
+3. Implementácia a testovanie na reálnych dátach.
+4. Odovzdanie, dokumentácia, riešenie beží na účtoch klienta; voliteľná ďalšia správa.
+
+## Stránky
+- [Úvod](https://stefanr.eu/): prehľad služieb a prístupu
+- [Automatizácie](https://stefanr.eu/automatizacie/): prepojenie systémov a automatizácia procesov
+- [AI riešenia](https://stefanr.eu/ai-agenti/): AI extrakcia dát, AI asistenti a chatboty
+- [Tvorba webov](https://stefanr.eu/weby/): weby na mieru a online rezervácie
+- [Cenník](https://stefanr.eu/cennik/): ceny, kalkulačka ručnej práce a časté otázky
+- [O mne](https://stefanr.eu/o-mne/): skúsenosti s ERP, CRM, dátami a procesmi
+- [Kontakt](https://stefanr.eu/kontakt/): formulár, telefón a WhatsApp
+- [Česká verzia](https://stefanr.eu/cz/): rovnaké stránky po česky
+
+## Kontakt
+- E-mail: ruzbasan@stefanr.eu
+- Telefón a WhatsApp: +420 703 699 903 (na WhatsApp odpovedá najrýchlejšie)
+- LinkedIn: https://www.linkedin.com/in/stefan-ruzbasan-36467b264/
+- Sídlo: Brno, Česko; služby online pre celé Slovensko a Česko

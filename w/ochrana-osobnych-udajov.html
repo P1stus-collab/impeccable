@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ochrana osobných údajov</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#070b14);--ink:light-dark(#0b1220,#eef3fb);--mute:light-dark(#4b5668,#a3afc4);--line:light-dark(#e3e9f1,#1f2a40);--a1:light-dark(#1f5cff,#7ea2ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Onest,system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:32px max(5vw,16px) 64px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+h1{font:800 clamp(32px,5vw,44px)/1.1 Manrope,sans-serif;margin:0 0 8px;letter-spacing:-.02em}
+h2{font:700 20px/1.3 Manrope,sans-serif;margin:32px 0 8px}
+p,li{color:var(--mute)}ul{padding-left:20px}
+a{color:var(--a1)}
+.lang{display:flex;padding:3px;border-radius:99px;border:1px solid var(--line)}
+.lang button{min-width:44px;min-height:38px;border:0;border-radius:99px;background:none;color:var(--mute);font:600 14px Onest,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+[data-l]{display:none}html[lang=sk] [data-l=sk],html[lang=cs] [data-l=cz]{display:block}
+.back{display:inline-block;margin-top:36px;font-weight:600}
+.logo{display:inline-flex;align-items:center;gap:10px;font:800 16px/1.08 Manrope,sans-serif;letter-spacing:-.02em;text-decoration:none;color:inherit}.logo img{display:block;width:25px;height:40px;flex:none}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <a class="logo" id="logo" href="/"><picture><source srcset="/assets/logo-symbol-tmavy.svg" media="(prefers-color-scheme:dark)"><img src="/assets/logo-symbol.svg" width="25" height="40" alt=""></picture><span>Štefan<br>Ružbašan</span></a>
+ <div class="lang" role="group" aria-label="Jazyk"><button type="button" id="b-sk" aria-pressed="true">SK</button><button type="button" id="b-cz" aria-pressed="false">CZ</button></div>
+</header>
+
+<section data-l="sk">
+<h1>Ochrana osobných údajov</h1>
+<p>Platné od 29. 12. 2026</p>
+<h2>Kto spracúva vaše údaje</h2>
+<p>Štefan Ružbašan, IČO 23444649, Brno, Česká republika. Kontakt: <a href="mailto:ruzbasan@stefanr.eu">ruzbasan@stefanr.eu</a>.</p>
+<h2>Aké údaje a prečo</h2>
+<p>Keď vyplníte kontaktný formulár, spracúvam meno, e-mail, telefón (ak ho uvediete), vybranú službu, spôsob a čas hovoru, ktorý vám vyhovuje, a text správy. Používam ich len na to, aby som odpovedal na váš dopyt a pripravil ponuku. Právnym základom je vykonanie opatrení pred uzavretím zmluvy na vašu žiadosť (čl. 6 ods. 1 písm. b) GDPR).</p>
+<p>Keď mi napíšete na WhatsApp, zavoláte alebo pošlete e-mail, spracúvam vaše číslo alebo adresu a obsah správy na rovnaký účel. WhatsApp prevádzkuje WhatsApp Ireland Limited podľa vlastných podmienok. Ak ho nechcete použiť, napíšte mi cez formulár alebo e-mail.</p>
+<p>Keď píšete AI asistentovi (chatbot na webe), text rozhovoru sa posiela na spracovanie jazykovému modelu Claude od spoločnosti Anthropic, aby vám mohol odpovedať. Ak v chate súhlasíte s odovzdaním kontaktu, uložím vaše meno, e-mail a zhrnutie s textom rozhovoru a ďalej s nimi narábam rovnako ako s dopytom z formulára. Rozhovory, ktoré neskončia odoslaním kontaktu, neukladám. Do chatu preto nepíšte citlivé údaje.</p>
+<h2>Ako dlho</h2>
+<p>Údaje uchovávam najviac 12 mesiacov od posledného kontaktu. Ak spolu začneme spolupracovať, uchovávam ich po dobu trvania spolupráce a podľa zákonných povinností (napríklad účtovníctvo).</p>
+<h2>Kto k nim má prístup</h2>
+<ul>
+ <li>WEDOS Internet, a. s. (hosting webu, servery v Českej republike),</li>
+ <li>môj server s nástrojom n8n, ktorý dopyt prijme, uloží a pošle mi upozornenie e-mailom,</li>
+ <li>Google Ireland Limited (e-mailová schránka a online hovory cez Google Meet). Údaje sa môžu preniesť do USA na základe rámca EU-US Data Privacy Framework,</li>
+ <li>Anthropic, PBC (USA), ktorý prevádzkuje jazykový model pre AI asistenta. Údaje z API nepoužíva na trénovanie modelov; prenos do USA prebieha na základe záruk podľa GDPR (štandardné zmluvné doložky),</li>
+ <li>Google Ireland Limited (Google Analytics), len ak povolíte meranie návštevnosti. Aj tu sa údaje môžu preniesť do USA na základe rovnakého rámca.</li>
+</ul>
+<p>Údaje nepredávam ani neposkytujem na marketing tretím stranám.</p>
+<h2>Vaše práva</h2>
+<p>Máte právo na prístup k údajom, ich opravu, vymazanie, obmedzenie spracúvania, prenosnosť a právo namietať. Udelený súhlas môžete kedykoľvek odvolať. Stačí napísať na <a href="mailto:ruzbasan@stefanr.eu">ruzbasan@stefanr.eu</a>. Ak sa domnievate, že údaje spracúvam nesprávne, môžete podať sťažnosť na Úrad pre ochranu osobných údajov (Úřad pro ochranu osobních údajů, uoou.gov.cz).</p>
+<h2 class="ck">Cookies a meranie návštevnosti</h2>
+<p>Web si v prehliadači ukladá zvolený jazyk a vašu voľbu o cookies. Do zatvorenia karty si pamätá aj priebeh rozhovoru s AI asistentom a hodnoty, ktoré zadáte do kalkulačky. Písma sa načítavajú z tohto webu, nie z externých služieb.</p>
+<p>Ak to povolíte, používam na meranie návštevnosti Google Analytics 4. Bez súhlasu sa nenačíta a nič nemeria. Po súhlase uloží cookies _ga a _ga_LSRD3Q34TW s náhodným identifikátorom najviac na 12 mesiacov. Spracúva navštívené stránky, zdroj návštevy, približnú polohu, typ zariadenia a informáciu, že bol odoslaný formulár, s vybranou službou a jazykom. Vaše meno, e-mail ani text správy doň neposielam. Reklamné funkcie sú vypnuté a údaje o návštevníkoch sa v Analytics uchovávajú najviac 14 mesiacov. Právnym základom je váš súhlas (čl. 6 ods. 1 písm. a) GDPR).</p>
+<p data-cookies>Na voľbu sa znova opýtam po 12 mesiacoch. Zmeniť ju môžete kedykoľvek: </p>
+<a class="back" href="/">← Späť na web</a>
+</section>
+
+<section data-l="cz">
+<h1>Ochrana osobních údajů</h1>
+<p>Platné od 29. 12. 2026</p>
+<h2>Kdo zpracovává vaše údaje</h2>
+<p>Štefan Ružbašan, IČO 23444649, Brno, Česká republika. Kontakt: <a href="mailto:ruzbasan@stefanr.eu">ruzbasan@stefanr.eu</a>.</p>
+<h2>Jaké údaje a proč</h2>
+<p>Když vyplníte kontaktní formulář, zpracovávám jméno, e-mail, telefon (pokud ho uvedete), vybranou službu, způsob a čas hovoru, který vám vyhovuje, a text zprávy. Používám je jen k tomu, abych odpověděl na vaši poptávku a připravil nabídku. Právním základem je provedení opatření před uzavřením smlouvy na vaši žádost (čl. 6 odst. 1 písm. b) GDPR).</p>
+<p>Když mi napíšete na WhatsApp, zavoláte nebo pošlete e-mail, zpracovávám vaše číslo nebo adresu a obsah zprávy ke stejnému účelu. WhatsApp provozuje WhatsApp Ireland Limited podle vlastních podmínek. Pokud ho nechcete použít, napište mi přes formulář nebo e-mail.</p>
+<p>Když píšete AI asistentovi (chatbot na webu), text rozhovoru se posílá ke zpracování jazykovému modelu Claude od společnosti Anthropic, aby vám mohl odpovědět. Pokud v chatu souhlasíte s předáním kontaktu, uložím vaše jméno, e-mail a shrnutí s textem rozhovoru a dále s nimi nakládám stejně jako s poptávkou z formuláře. Rozhovory, které neskončí odesláním kontaktu, neukládám. Do chatu proto nepište citlivé údaje.</p>
+<h2>Jak dlouho</h2>
+<p>Údaje uchovávám nejvýše 12 měsíců od posledního kontaktu. Pokud spolu začneme spolupracovat, uchovávám je po dobu spolupráce a podle zákonných povinností (například účetnictví).</p>
+<h2>Kdo k nim má přístup</h2>
+<ul>
+ <li>WEDOS Internet, a. s. (hosting webu, servery v České republice),</li>
+ <li>můj server s nástrojem n8n, který poptávku přijme, uloží a pošle mi upozornění e-mailem,</li>
+ <li>Google Ireland Limited (e-mailová schránka a online hovory přes Google Meet). Údaje se mohou přenášet do USA na základě rámce EU-US Data Privacy Framework,</li>
+ <li>Anthropic, PBC (USA), který provozuje jazykový model pro AI asistenta. Údaje z API nepoužívá k trénování modelů; přenos do USA probíhá na základě záruk podle GDPR (standardní smluvní doložky),</li>
+ <li>Google Ireland Limited (Google Analytics), jen pokud povolíte měření návštěvnosti. I zde se údaje mohou přenášet do USA na základě stejného rámce.</li>
+</ul>
+<p>Údaje neprodávám ani je neposkytuji třetím stranám pro marketing.</p>
+<h2>Vaše práva</h2>
+<p>Máte právo na přístup k údajům, jejich opravu, výmaz, omezení zpracování, přenositelnost a právo vznést námitku. Udělený souhlas můžete kdykoli odvolat. Stačí napsat na <a href="mailto:ruzbasan@stefanr.eu">ruzbasan@stefanr.eu</a>. Pokud se domníváte, že údaje zpracovávám nesprávně, můžete podat stížnost u Úřadu pro ochranu osobních údajů (uoou.gov.cz).</p>
+<h2 class="ck">Cookies a měření návštěvnosti</h2>
+<p>Web si v prohlížeči ukládá zvolený jazyk a vaši volbu o cookies. Do zavření karty si pamatuje i průběh rozhovoru s AI asistentem a hodnoty, které zadáte do kalkulačky. Písma se načítají z tohoto webu, ne z externích služeb.</p>
+<p>Pokud to povolíte, používám k měření návštěvnosti Google Analytics 4. Bez souhlasu se nenačte a nic neměří. Po souhlasu uloží cookies _ga a _ga_LSRD3Q34TW s náhodným identifikátorem nejvýše na 12 měsíců. Zpracovává navštívené stránky, zdroj návštěvy, přibližnou polohu, typ zařízení a informaci, že byl odeslán formulář, s vybranou službou a jazykem. Vaše jméno, e-mail ani text zprávy do něj neposílám. Reklamní funkce jsou vypnuté a údaje o návštěvnících se v Analytics uchovávají nejvýše 14 měsíců. Právním základem je váš souhlas (čl. 6 odst. 1 písm. a) GDPR).</p>
+<p data-cookies>Na volbu se znovu zeptám po 12 měsících. Změnit ji můžete kdykoli: </p>
+<a class="back" href="/cz/">← Zpět na web</a>
+</section>
+</main>
+<script>
+{
+const $=id=>document.getElementById(id),czUrl=location.pathname.startsWith('/cz/');
+const save=l=>{try{localStorage.setItem('lang',l)}catch(e){}};
+const set=l=>{const cz=l==='cz';document.documentElement.lang=cz?'cs':'sk';document.title=cz?'Ochrana osobních údajů':'Ochrana osobných údajov';$('b-sk').setAttribute('aria-pressed',!cz);$('b-cz').setAttribute('aria-pressed',cz);$('logo').href=cz?'/cz/':'/';document.querySelectorAll('.ck').forEach((h,i)=>{if(i===(cz?1:0))h.id='cookies';else h.removeAttribute('id')})};
+let l='';
+if(czUrl)l='cz';
+else{
+ try{l=localStorage.getItem('lang')||''}catch(e){}
+ if(!l){const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';l=tz==='Europe/Prague'?'cz':tz==='Europe/Bratislava'?'sk':/^cs/i.test(navigator.language||'')?'cz':'sk'}
+}
+set(l);
+if(location.hash==='#cookies')$('cookies').scrollIntoView();
+$('b-sk').addEventListener('click',()=>{save('sk');if(czUrl)location.href='/ochrana-osobnych-udajov/';else set('sk')});
+$('b-cz').addEventListener('click',()=>{save('cz');if(!czUrl)location.href='/cz/ochrana-osobnich-udaju/'});
+}
+</script>
+<script src="/assets/meranie.js?v=ga1221"></script>
+</body>
+</html>
