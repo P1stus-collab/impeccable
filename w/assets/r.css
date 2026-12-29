@@ -147,3 +147,6 @@ footer .sr-ck-set:hover{color:var(--ink);text-decoration:underline;text-underlin
 /* úzky telefón: v lište ostáva logo, jazyk a menu; výzva je v menu aj hneď v úvode */
 nav .in>.logo,nav .in>.lang,nav .in>.menu{flex:none}
 @media(max-width:560px){nav .in>.btn.p{display:none!important}nav .in>.lang{margin-left:auto}nav .in{gap:10px}}
+
+/* overiteľný výsledok pod recenziou, mimo citácie */
+.fk{margin:0;padding-top:14px;border-top:1px solid color-mix(in srgb,currentColor 28%,transparent);font-size:15.5px;line-height:1.5}.rc .fk b{display:inline}.fk a{color:inherit;font-weight:600;text-underline-offset:3px;white-space:nowrap}
