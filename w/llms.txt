@@ -7,8 +7,8 @@
 - Automatizácia a integrácie systémov (n8n, Make, API, ETL; Pipedrive, ClickUp, Pohoda, Helios, Excel, Gmail/Outlook, Slack, Power BI): cena podľa rozsahu, 30 dní podpory v cene.
 - Praktické AI riešenia (AI extrakcia údajov z faktúr a dokumentov, triedenie dopytov, AI asistenti/chatboty nad firemnými podkladmi): cena podľa rozsahu, 30 dní ladenia v cene.
 - Pri automatizácii a AI zaznie orientačná suma na bezplatnom hovore, pevná cena príde do 2 dní.
-- Mesačná starostlivosť: správa webu 9 €, údržba automatizácií 15 €, AI asistent v prevádzke 19 € mesačne.
-- Na slovenských stránkach sú ceny v eurách, na českých v korunách: web od 4 900 Kč, starostlivosť 230, 390 a 480 Kč mesačne.
+- Mesačná starostlivosť: správa webu 9 € mesačne; údržba automatizácií a AI asistent v prevádzke podľa rozsahu, suma je súčasťou cenovej ponuky.
+- Na slovenských stránkach sú ceny v eurách, na českých v korunách: web od 4 900 Kč, správa webu 230 Kč mesačne.
 - Ceny sú konečné (nie je platiteľ DPH). Polovica vopred, zvyšok po odovzdaní.
 
 ## Ako spolupráca prebieha
